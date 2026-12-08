@@ -1,0 +1,18 @@
+[log] chart.drawings supported: true
+[log] hline: dw-1
+[log] trendline: dw-2
+[log] box: dw-3
+[log] text: dw-4
+[log] arrow: dw-5
+[warning] [.WebGL-0x25b4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x25b4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x25b4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x25b4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] CRUD：update/lock/bringToFront/remove 调用无异常
+[log] all() 数量: 5
+[log] toJSON version: 1 drawings: 5
+[log] 清空后 all(): 0
+[log] 往返无损: YES
+[log] 样例 doc（首条）: {"id":"dw-1","type":"hline","paneId":"price","anchors":[{"time":1725667200000,"price":33610.1520112661}],"style":{"lineColor":"#38c0fd","lineWidth":2,"lineStyle":"dashed","color":"#ffee58","width":3},"locked":false,"visible":true,"zIndex":-0.5,"createdAt":1795705617591}
+[log] 事件 fired: drawing:created,drawing:removed
+[log] P3 结论：程序化画线+CRUD+序列化往返 全通

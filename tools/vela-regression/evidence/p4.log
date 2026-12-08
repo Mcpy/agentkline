@@ -1,0 +1,10 @@
+[log] 甲 marks.add ×6（panel content 含 reason）
+[log] 聚簇种子已加（与 trade-0 同 bar）
+[log] 乙 MarkerSeries 买卖箭头 emit ok（legend:false host-owned）
+[warning] [.WebGL-0x34400184800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x34400184800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x34400184800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x34400184800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] marks.all(): 7
+[log] group 定义: (运行时缺 groupDefinitions，类型层有——记录遗留)
+[log] P4 结论：甲(marks+panel+聚簇+click) 与 乙(MarkerSeries 箭头) 均已挂载；弹窗视觉见截图（click 需交互，事件订阅就绪）

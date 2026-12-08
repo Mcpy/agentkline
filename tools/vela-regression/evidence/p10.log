@@ -1,0 +1,13 @@
+[warning] [.WebGL-0x8c4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x8c4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x8c4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x8c4001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] drawings.supported=true
+[log] A toolbar={"exists":true,"width":44,"cells":8,"groups":7,"labels":["Lines","Fibonacci","Patterns","Measurements","Shapes","Text","Icons"],"gutter":"44px","canvas":[44,0,1556,640]}
+[log] B flyout={"open":true,"count":17,"labels":["Trend Line","Horizontal Line","Ray","Extended Line","Vertical Line","Horizontal Ray"]}
+[log] C place={"before":0,"after":1,"createdEvent":true,"anchors":2,"id":"dw-1"}
+[log] D add={"fib":true,"docVersion":1,"total":2,"types":["trendline","fibretracement"],"styleKeys":["lineColor","lineWidth","lineStyle"]}
+[log] E settings={"barOpen":true,"panelOpen":true,"rect":[962,188,362,442],"inside":true,"hasShowOn":true,"controls":["Line","Style","Extend","Show","Label side","Numbers","Labels"]}
+[log] F undo={"canUndo1":true,"afterUndo":1,"afterRedo":2,"beforeReload":true,"afterReload":false,"clearsHistory":true}
+[log] G text={"ok":true,"value":"P10 文本"}
+[log] RESULT: PASS {"A":true,"B":true,"C":true,"D":true,"E":true,"F":true,"G":true}

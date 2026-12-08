@@ -1,0 +1,18 @@
+[log] registered poc-multi + poc-rsi
+[log] chart ready
+[log] poc-rsi start ctx.id=native-3
+[warning] [.WebGL-0x67c001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x67c001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x67c001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x67c001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] ctx.id seen by start(): ["native-1","native-2"]
+[log] handle.id: ["native-1","native-2"]
+[log] pane price kind=price inds=[{"id":"native-1","title":"PoC Multi","ownScale":false},{"id":"native-2","title":"PoC Multi","ownScale":false}]
+[log] pane pane-native-3 kind=study inds=[{"id":"native-3","title":"PoC RSI","ownScale":false}]
+[log] totals: series=7 fills=3 priceLines=3 panes=2
+[log]   ind poc-multi id=native-1 series={"line":1} fills=0 priceLines=0
+[log]   ind poc-multi id=native-2 series={"line":1} fills=0 priceLines=0
+[log]   ind poc-rsi id=native-3 series={"line":5} fills=3 priceLines=3
+[log] A1 ctx.id≡传入id: FAIL  A2 pane 列出实例 id/title: FAIL
+[log] B1 priceLines 挂载: PASS  B2 隐藏 anchor 区带填充: PASS
+[log] RESULT: PARTIAL — ctxOk=false idsOk=false plOk=true fillOk=true

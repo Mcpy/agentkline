@@ -1,0 +1,110 @@
+{
+ "supported": true,
+ "toolbar": {
+  "exists": true,
+  "width": 44,
+  "cells": 8,
+  "groups": 7,
+  "labels": [
+   "Lines",
+   "Fibonacci",
+   "Patterns",
+   "Measurements",
+   "Shapes",
+   "Text",
+   "Icons"
+  ],
+  "gutter": "44px",
+  "canvas": [
+   44,
+   0,
+   1556,
+   640
+  ]
+ },
+ "flyout": {
+  "open": true,
+  "count": 17,
+  "labels": [
+   "Trend Line",
+   "Horizontal Line",
+   "Ray",
+   "Extended Line",
+   "Vertical Line",
+   "Horizontal Ray"
+  ]
+ },
+ "place": {
+  "before": 0,
+  "after": 1,
+  "createdEvent": true,
+  "anchors": 2,
+  "id": "dw-1"
+ },
+ "add": {
+  "fib": true,
+  "docVersion": 1,
+  "total": 2,
+  "types": [
+   "trendline",
+   "fibretracement"
+  ],
+  "styleKeys": [
+   "lineColor",
+   "lineWidth",
+   "lineStyle"
+  ]
+ },
+ "quickBar": {
+  "open": true,
+  "rect": [
+   962,
+   140,
+   380,
+   40
+  ]
+ },
+ "settings": {
+  "barOpen": true,
+  "panelOpen": true,
+  "rect": [
+   962,
+   188,
+   362,
+   442
+  ],
+  "inside": true,
+  "hasShowOn": true,
+  "controls": [
+   "Line",
+   "Style",
+   "Extend",
+   "Show",
+   "Label side",
+   "Numbers",
+   "Labels"
+  ]
+ },
+ "undo": {
+  "canUndo1": true,
+  "afterUndo": 1,
+  "afterRedo": 2,
+  "beforeReload": true,
+  "afterReload": false,
+  "clearsHistory": true
+ },
+ "text": {
+  "ok": true,
+  "value": "P10 文本"
+ },
+ "assertions": {
+  "A": true,
+  "B": true,
+  "C": true,
+  "D": true,
+  "E": true,
+  "F": true,
+  "G": true
+ },
+ "pass": true
+}

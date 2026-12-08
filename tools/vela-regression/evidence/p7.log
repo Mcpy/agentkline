@@ -1,0 +1,13 @@
+[log] feed.load AAA/USD
+[log] ① chart.renderer.set("attribution",false): 调用无异常（水印目验见截图）
+[log] ① chart.renderer 面: renderer
+[log] ① renderer 方法: constructor,supports,get,set,setLegendActions,setDrawingActions,setLegendCallouts,setLegendOverviewAction,openIndicatorSettings,screenshot,screenshotCanvas,getConfig,applyConfig,onConfigChanged,onCrosshairMove,onClick,onAxisLongPress,dataWindowReadout,setSymbolPicker,focus,setExternalCrosshair,closeDialogs,openSettings,setSettingsSections,setSettingsVisibility,listSettingsIds,setLayoutMode,setWallClock
+[warning] [.WebGL-0x214001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x214001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x214001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x214001c8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] ② viewport:changed fired: 1 | range:changed: 0
+[log] feed.load BBB/USD
+[log] ③ setMarket resolve ok; market:changed fired: 1
+[log] ④ isGroupVisible 初/关/开: true false true
+[log] P7 结论：四点补验完成，见上

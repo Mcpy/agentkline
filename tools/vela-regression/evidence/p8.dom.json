@@ -1,0 +1,3 @@
+{
+ "#results": "registered poc-bands + poc-circles\nchart ready\nbands emit ok (3 line series + 1 fill)\ncircles emit ok (kind=circles)\ntotals: series=4 fills=1 panes=1\n  ind poc-bands series={\"line\":3} fills=1\n  ind poc-circles series={\"circles\":1} fills=0\ncircles series count=1  fills count=1\nRESULT: PASS — bands(fill) + circles 均可经 emit 口挂载渲染"
+}

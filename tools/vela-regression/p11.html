@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>P11 — 画线 UI 中文化可行性</title>
+<style>body{background:#14161a;color:#ddd;font:12px monospace;margin:0}#chart{width:100%;height:640px}#out{white-space:pre-wrap;padding:8px}</style></head>
+<body><div id="chart"></div><div id="out"></div>
+<script src="./package/dist/vela.global.min.js"></script><script src="./mock-data.js"></script>
+<script>
+const V=window.Vela, O=MOCK.ohlcv;
+const ZH_TYPES={trendline:'趋势线',hline:'水平线',ray:'射线',extendedline:'延长线',vline:'垂直线',box:'矩形',text:'文字',fibretracement:'斐波那契回撤',fibextension:'斐波那契扩展'};
+const ZH_FIELDS={'Line color':'线颜色','Line width':'线宽','Line style':'线型','Arrow':'箭头',
+ 'Extend left':'向左延长','Extend right':'向右延长','Text':'文字','Text color':'文字颜色',
+ 'Text size':'字号','Bold':'粗体','Italic':'斜体','Border color':'边框颜色','Border width':'边框宽度',
+ 'Border style':'边框线型','Fill color':'填充色','Fill':'填充','Show on':'显示周期','Levels':'层级',
+ 'Line':'线','Style':'样式','Extend':'延长'};
+let applied=0;
+for(const [t,label] of Object.entries(ZH_TYPES)){
+  const m=V.getDrawingType&&V.getDrawingType(t); if(!m) continue;
+  V.registerDrawingType(Object.assign({},m,{label,create(init){
+    const d=m.create(init); const orig=d.schema.bind(d);
+    d.schema=()=>{const s=orig(); return Object.assign({},s,{fields:(s.fields||[]).map(f=>Object.assign({},f,{label:ZH_FIELDS[f.label]||f.label}))});};
+    return d;}}));
+  applied++;
+}
+(async()=>{
+  const chart=new V.Vela('#chart',{data:O,symbol:'MOCK/USD',timeframe:'1d',theme:'dark',volume:false});
+  await chart.ready(); await new Promise(r=>setTimeout(r,400));
+  chart.drawings.setToolbar(true);
+  const fib=chart.drawings.add('fibretracement',{paneId:'price',anchors:[
+    {time:O[420].time,price:O[420].low},{time:O[470].time,price:O[470].high}]});
+  window.__chart=chart;
+  window.__P11={done:true,applied,id:fib&&fib.id,open:()=>chart.drawings.openSettings(fib.id),
+    typeLabels:V.drawingTypes().filter(t=>ZH_TYPES[t.type]).map(t=>[t.type,t.label]),
+    fibFields:fib?fib.schema().fields.map(f=>f.label):[]};
+  document.getElementById('out').textContent=JSON.stringify(window.__P11,null,1);
+})();
+</script></body></html>

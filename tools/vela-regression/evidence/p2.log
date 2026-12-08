@@ -1,0 +1,18 @@
+[log] feed.load(MOCK/USD,1d) 历史 500 根
+[log] feed.subscribe 建立（= WS 连接点）
+[log] chart ready + 指标挂载（数据全走自定义 feed）
+[log] emit#1(start) bars=500 lastClose=49816.63932638757
+[warning] [.WebGL-0x2ccc001c9400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x2ccc001c9400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x2ccc001c9400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x2ccc001c9400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] emit#2(onBars) bars=500 lastClose=49636.89
+[log] emit#3(onBars) bars=500 lastClose=49559.94
+[log] emit#4(onBars) bars=500 lastClose=49450.45
+[log] emit#8(onBars) bars=500 lastClose=49487.49
+[log] WS 推送新 bar #501 t=2025-05-15
+[log] emit#16(onBars) bars=501 lastClose=49308.92
+[log] P2 结果：wsTicks=15 onBars回调=15 emits=16 feedBars=501
+[log] P2 结论：WS→feed.subscribe.onBar→框架→onBars→重算重发 全链路通（后端 WS 集成点确认）
+[log] WS 推送新 bar #502 t=2025-05-16
+[log] emit#24(onBars) bars=502 lastClose=49666.65

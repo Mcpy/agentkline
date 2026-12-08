@@ -1,0 +1,13 @@
+[log] registered poc-bands + poc-circles
+[log] chart ready
+[log] bands emit ok (3 line series + 1 fill)
+[log] circles emit ok (kind=circles)
+[warning] [.WebGL-0x27c4001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x27c4001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x27c4001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[warning] [.WebGL-0x27c4001c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[log] totals: series=4 fills=1 panes=1
+[log]   ind poc-bands series={"line":3} fills=1
+[log]   ind poc-circles series={"circles":1} fills=0
+[log] circles series count=1  fills count=1
+[log] RESULT: PASS — bands(fill) + circles 均可经 emit 口挂载渲染
